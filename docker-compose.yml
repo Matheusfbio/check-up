@@ -1,0 +1,39 @@
+# docker-compose.yml — Pulso
+# Uso local:  docker compose up -d --build
+# Render:     conecte o repo GitHub e use o Dockerfile direto (o compose serve de referência)
+#             Volume persistente em /app/data é OBRIGATÓRIO no Render (Settings → Disks)
+
+services:
+  pulso:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pulso
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=4320
+      - HOST=0.0.0.0
+      # Configure em produção no painel do Render (Environment Variables):
+      # - PULSO_PUBLIC_URL=https://seu-app.onrender.com
+      # - PULSO_TRUST_PROXY=1
+      # - PULSO_SETUP_TOKEN=seu-token-seguro-aqui  (opcional: fixa o código de instalação)
+    ports:
+      - "4320:4320"
+    volumes:
+      - pulso-data:/app/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:4320/api/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  pulso-data:
+    # No Render: NÃO use este volume nomeado.
+    # Crie um Disk em Settings → Disks:
+    #   Name: pulso-data
+    #   Mount Path: /app/data
+    #   Size: 10 GB (mínimo recomendado)
+    driver: local

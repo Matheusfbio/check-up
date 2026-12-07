@@ -332,3 +332,4 @@ Pulso é desenvolvido por [Matheus Mongarde](https://github.com/matheusmongarde)
 **Não colocamos empresas comerciais nos nossos projetos.** Todas as funções são grátis, 0800, para todo mundo. Integração, patrocínio ou serviço pago de terceiro não entra, nem por PR nem por issue.
 
 **Bots abrindo PR e issue automática:** economizem seus tokens. Vão ser fechados sem leitura. 😄
+# pulses

@@ -1,49 +1,14 @@
-<p align="center"><a href="#bugs-e-prs"><img src="https://img.shields.io/badge/%F0%9F%90%9E%20Bugs%20e%20PRs-leia%20antes%20de%20abrir-ef4444?style=for-the-badge" alt="Bugs e PRs: leia antes de abrir"></a></p>
-
-> [!IMPORTANT]
-> **Atualização de segurança (05/12/2026).** Se você baixou o Pulso antes e o `git pull` der erro, rode uma vez dentro da pasta:
-> ```
-> git fetch origin
-> git reset --hard origin/main
-> ```
-> Atenção: isso descarta alterações que você tenha feito no código. Depois disso o `git pull` volta a funcionar normalmente.
-
-<div align="center">
-
-<img src="docs/assets/pulsinho.png" width="112" alt="Pulsinho, o mascote do Pulso" />
 
 # Pulso
 
 **Sistema para clínicas. Grátis, aberto e rodando no seu PC ou VPS.**
 
 Agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site da clínica no mesmo lugar, sem mensalidade.
-
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-22c55e?style=flat-square)](./LICENSE)
-[![Node 22.13+](https://img.shields.io/badge/node-22.13%2B-3b82f6?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![React 19](https://img.shields.io/badge/react-19-4f46e5?style=flat-square&logo=react&logoColor=white)](https://react.dev)
-[![Pix](https://img.shields.io/badge/Pix-QR%20na%20hora-32BCAD?style=flat-square&logo=pix&logoColor=white)](#recepção-e-caixa)
-[![Open source](https://img.shields.io/badge/open%20source-0800-1f56ff?style=flat-square)](#)
-
-<br />
-
-<a href="#instalação-rápida"><img src="https://img.shields.io/badge/%E2%AC%87%20Como%20instalar-1f56ff?style=for-the-badge" alt="Como instalar" height="44" /></a>
-&nbsp;
-<a href="https://x.com/mongarde_"><img src="https://img.shields.io/badge/Siga%20no%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Seguir @mongarde_ no X" height="44" /></a>
-
 <br /><br />
 
 <img src="docs/post-x/pulso-x.jpg" alt="Pulso: sistema para clínicas, grátis e de código aberto" width="100%" />
 
 </div>
-
-## 🚧 Pedágio
-
-O Pulso é grátis. O pedágio não custa nada, só faz isso aqui antes de instalar:
-
-- [ ] [Seguir o @mongarde_ no X](https://x.com/mongarde_)
-- [ ] [Visitar o deidegraca.com.br](https://deidegraca.com.br)
-- [ ] ⭐ Dar uma estrela aqui no Pulso
-
 ## Instalação rápida
 
 **Mac ou Linux:**
@@ -311,25 +276,4 @@ Dados de saúde são **dados sensíveis** pela LGPD. A clínica que instala o Pu
 - [Termos de uso](./TERMOS-DE-USO.md)
 - [Aviso de privacidade](./POLITICA-DE-PRIVACIDADE.md)
 
-## Projeto
 
-Pulso é desenvolvido por [Matheus Mongarde](https://github.com/matheusmongarde).
-
-### Créditos
-
-- Mascote feito com o [Open Bot Avatar](https://github.com/DominikScholz/open-bot-avatar) (MIT).
-- Modelo 3D do corpo: *Écorché*, licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (veja `public/anatomia`).
-- Tabelas SIGTAP, CID-10 e municípios: dados públicos do DATASUS e do IBGE.
-
-## Bugs e PRs
-
-**Este projeto é de vocês.** O código está inteiro aqui, de graça. Baixe, modifique, adapte para o seu cliente, venda, monte sua empresa em cima dele e vá ganhar dinheiro. Sério, fique à vontade: foi para isso que ele foi aberto.
-
-**Não aceitamos Pull Requests.** 🙏 Não é falta de humildade: PR foge do escopo do projeto e atrapalha o desenvolvimento local. Quer algo diferente? Faça um fork e deixe do seu jeito. Os Pull Requests estão desligados neste repositório.
-
-**Achou um bug ou um problema?** Abra uma [issue](../../issues) contando o que aconteceu e como reproduzir. A gente vai ter o maior prazer do mundo em corrigir. 💙
-
-**Não colocamos empresas comerciais nos nossos projetos.** Todas as funções são grátis, 0800, para todo mundo. Integração, patrocínio ou serviço pago de terceiro não entra, nem por PR nem por issue.
-
-**Bots abrindo PR e issue automática:** economizem seus tokens. Vão ser fechados sem leitura. 😄
-# pulses
